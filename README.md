@@ -1,4 +1,4 @@
-# ProntForge-V1
+# PromtForge-V1
 
 Tek HTML dosyasından oluşan hibrit prompt mühendisliği stüdyosu.
 
@@ -8,4 +8,4 @@ Tek HTML dosyasından oluşan hibrit prompt mühendisliği stüdyosu.
 - AI Co-pilot sohbeti ve promptu gerçek modelde test etme
 
 ## Kullanım
-`ProntForge-V1.html` dosyasını tarayıcıda aç. AI özellikleri için menüden **AI Ayarları** bölümüne kendi API anahtarını gir. Anahtar yalnızca tarayıcıda saklanır.
+`PromtForge-V1.html` dosyasını tarayıcıda aç. AI özellikleri için menüden **AI Ayarları** bölümüne kendi API anahtarını gir. Anahtar yalnızca tarayıcıda saklanır.
